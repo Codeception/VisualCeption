@@ -103,7 +103,9 @@ class VisualCeption extends CodeceptionModule implements MultiSession
         $this->utils = new Utils();
 
         $this->maximumDeviation = $this->config["maximumDeviation"];
+        
         $this->saveCurrentImageIfFailure = (boolean)$this->config["saveCurrentImageIfFailure"];
+        
         $this->referenceImageDir = (file_exists($this->config["referenceImageDir"]) ? "" : codecept_data_dir()) . $this->config["referenceImageDir"];
 
         if (!is_dir($this->referenceImageDir)) {
