@@ -11,11 +11,11 @@
     "ext-mbstring": "*",
     "ext-zip": "*",
     "ext-xml": "*",
-    "codeception/codeception": "^5.0",
-    "codeception/module-webdriver": "^3.2"
+    "codeception/codeception": "^5.0 || ^6.0",
+    "codeception/module-webdriver": "^3.2 || ^4.0"
   },
   "require-dev": {
-    "phpunit/phpunit": "^9.5"
+    "phpunit/phpunit": "^9.5 || ^12.5 || ^13.5"
   },
   "autoload": {
     "classmap": [
